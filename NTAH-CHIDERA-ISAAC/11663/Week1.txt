@@ -1,0 +1,7 @@
+What is Software Engineering?
+
+Software engineering is the process of designing, developing,
+testing, and maintaining software using engineering principles. It focuses on 
+creating reliable and efficient programs that meet user needs. Software engineers use structured
+methods and tools to manage complex projects, improve quality, and reduce errors. The goal of software engineering is 
+to produce high-quality software that is easy to maintain and performs well.
